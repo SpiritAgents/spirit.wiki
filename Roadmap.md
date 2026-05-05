@@ -1,5 +1,5 @@
 ## Roadmap
 
-- [ ] Replace Rust CLI with TypeScript
+- [ ] ~Replace Rust CLI with TypeScript~ (soooo hard)
   - [ ] Nothing here
 - Etc.
